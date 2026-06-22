@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Invoice FX Rate Tracker Template</title>
+    <meta name="description" content="A simple invoice FX rate tracker template with FXpeek exchange-rate-by-date, CSV, API, and spreadsheet reference links.">
+    <style>
+      body { margin: 0; font-family: Arial, sans-serif; color: #152033; background: #f7f8fb; line-height: 1.55; }
+      main { max-width: 920px; margin: 0 auto; padding: 42px 20px; }
+      h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; }
+      h2 { margin-top: 34px; }
+      a { color: #0a5bd8; }
+      .panel { background: #fff; border: 1px solid #d8e0ee; border-radius: 8px; padding: 18px; margin: 16px 0; }
+      table { border-collapse: collapse; width: 100%; background: #fff; }
+      th, td { border: 1px solid #d8e0ee; padding: 10px; text-align: left; }
+      th { background: #edf3fb; }
+      code { background: #edf3fb; padding: 2px 5px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Invoice FX Rate Tracker Template</h1>
+      <p>Track invoice-date exchange rates, converted amounts, and source URLs for accounting, ecommerce, freelance, and month-end reporting workflows.</p>
+
+      <section class="panel">
+        <h2>FXpeek reference links</h2>
+        <ul>
+          <li><a href="https://fxpeek.com/en/answers/exchange-rate-by-date?utm_source=github_pages&amp;utm_medium=site&amp;utm_campaign=fxpeek_invoice_fx_tracker&amp;utm_content=exchange_rate_by_date">Exchange rate by date</a></li>
+          <li><a href="https://fxpeek.com/en/answers/excel-spreadsheet-historical-rates?utm_source=github_pages&amp;utm_medium=site&amp;utm_campaign=fxpeek_invoice_fx_tracker&amp;utm_content=spreadsheet_guide">Google Sheets and Excel guide</a></li>
+          <li><a href="https://fxpeek.com/en/api?utm_source=github_pages&amp;utm_medium=site&amp;utm_campaign=fxpeek_invoice_fx_tracker&amp;utm_content=api_csv">Historical exchange-rate API and CSV docs</a></li>
+          <li><a href="https://fxpeek.com/llms-full.txt?utm_source=github_pages&amp;utm_medium=site&amp;utm_campaign=fxpeek_invoice_fx_tracker&amp;utm_content=llms_full">FXpeek llms-full.txt</a></li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Template columns</h2>
+        <table>
+          <tr><th>Column</th><th>Purpose</th></tr>
+          <tr><td><code>invoice_id</code></td><td>Invoice or order ID</td></tr>
+          <tr><td><code>invoice_date</code></td><td>Date used for accounting conversion</td></tr>
+          <tr><td><code>base_currency</code></td><td>Invoice currency</td></tr>
+          <tr><td><code>quote_currency</code></td><td>Reporting currency</td></tr>
+          <tr><td><code>fxpeek_source_url</code></td><td>Reference evidence URL</td></tr>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2>Best-fit use cases</h2>
+        <ul>
+          <li>Invoice conversion by document date</li>
+          <li>Month-end FX notes</li>
+          <li>Ecommerce order export cleanup</li>
+          <li>Freelance client billing records</li>
+          <li>Spreadsheet audit trails</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

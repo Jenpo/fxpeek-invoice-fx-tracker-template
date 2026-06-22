@@ -1,0 +1,3 @@
+invoice_id,invoice_date,base_currency,quote_currency,invoice_amount,fx_rate,converted_amount,fxpeek_source_url,notes
+INV-1001,2025-12-31,USD,JPY,1200,157.20,188640,https://fxpeek.com/en/answers/exchange-rate-by-date?utm_source=github&utm_medium=repo&utm_campaign=fxpeek_invoice_fx_tracker&utm_content=template_example,Example only; replace with your invoice date and policy note.
+INV-1002,2025-12-31,EUR,USD,850,1.04,884,https://fxpeek.com/en/api?utm_source=github&utm_medium=repo&utm_campaign=fxpeek_invoice_fx_tracker&utm_content=template_api,Example only; document the exact reference source used.
